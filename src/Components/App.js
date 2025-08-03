@@ -85,6 +85,7 @@ export default function App() {
             friendList={friendList}
             selectedId={selectedId}
             handleSplitBill={handleSplitBill}
+            key={selectedId}
           />
         )}
       </div>
